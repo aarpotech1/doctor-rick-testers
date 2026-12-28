@@ -44,15 +44,15 @@ DESIGN UNDER TEST: DOCTOR RICK 1
 --------------------------------------------------------------------
 
 STATION 1 — INTAKE
-Files: 32   Total bytes: 158660
+Files: 32   Total bytes: 164199
   72b019a91fda92de…        1641  BENCH.json
   aa3df68121dba056…         133  INSTALL.bat
   fd5455b4e06ce42b…        1678  LABEL.txt
   f9ed4a284d8f6ac0…        3185  LICENSE.txt
   6d689cd6276c3863…        3245  README-FULL.txt
   bb8ff5a43583f8c3…        3245  README.md
-  5fd41de532d02983…         695  RICKY-BENCH-RUN.txt
-  aa28cbec92d7b04e…       25111  RICKY-REPORT.txt
+  cc43128bdc2d3109…         695  RICKY-BENCH-RUN.txt
+  19e4a7ee55c44ba1…       30650  RICKY-REPORT.txt
   80aff04d73b1d45b…         140  RUN-DOCTOR-RICK.bat
   f9c30a4e63de13fa…        5497  STORE-LISTING.txt
   87ba407c2c59aed7…       11482  captains_updater.py
@@ -80,12 +80,12 @@ Files: 32   Total bytes: 158660
 
 STATION 2 — INTEGRITY
 No bundle manifest presented. The bench built a bundle of the design on the Bond-and-Nasty road and verified it:
-Bundle: 32 files, 158660 bytes — verification: ALL CLEAN
+Bundle: 32 files, 164199 bytes — verification: ALL CLEAN
 
 STATION 3 — STRUCTURE
 Python files: 18   Compile: 18 clean, 0 failed
 Self-test (declared in the manifest): python3 selftest.py
-Exit code: 0   PASS lines: 72   FAIL lines: 0   Ran in 3.66s
+Exit code: 0   PASS lines: 72   FAIL lines: 0   Ran in 3.42s
   | PASS the installer uninstalls with a clean receipt
   | PASS a second uninstall refuses plainly
   | VERDICT: ALL PROVEN.
@@ -115,8 +115,8 @@ Claim: the suite presents twenty files or more
   -> PROVEN
 
 STATION 5 — METERS
-Intake (walk + SHA-256 of every file): 0.00s for 0.15 MB — 170.6 MB/s — load band green (house bars: green >= 40 MB/s, yellow >= 15)
-Whole bench run: 3.76s
+Intake (walk + SHA-256 of every file): 0.00s for 0.16 MB — 121.4 MB/s — load band green (house bars: green >= 40 MB/s, yellow >= 15)
+Whole bench run: 3.52s
 Bands are the house load bands, green/yellow/red, with the raw numbers printed — the MLPerf shape: timed, bounded, reported under stated conditions.
 
 STATION 6 — NO-BRAIN WALK
@@ -126,11 +126,11 @@ Inner material found: NONE — no file carries a brain/key/sealed/kernel/bank ma
 STATION 7 — DRIVERS (the Computer Update System)
 THE COMPUTER UPDATE SYSTEM — the one-button sweep
 Bench Press 2027 · governed by Ricky, Artificial Intelligence Benchmark Tester
-Sweep time: 2026-12-28 06:52 UTC
+Sweep time: 2026-12-28 06:56 UTC
 Driver links: the fleet driver link library has NOT landed yet — this sweep benches against the programs' own manifests, and says so.
 
 APPLICATION: DOCTOR RICK 1
-  folder: /home/runner/work/doctor-rick-full/doctor-rick-full/stage
+  folder: /home/runner/work/doctor-rick-testers/doctor-rick-testers/stage
   driver manifest read: drivers-manifest.json (6 entries)
   ROAD — SUPPORTING RUNTIMES (no single road)
     [NOT CHECKED] Python runtime
@@ -164,12 +164,12 @@ Stamps are the bench's honesty stamps: a driver is CURRENT only when both versio
 
 STATION 8 — THE LEARNING ROOM (contained; no way out)
 The design's own documents are the provisioned material — loaded by the test-giver through intake, before the questioning. The competitor (the bench's standard student, the measuring instrument, named openly) has no access to the outside at all: all it has is what the room gave its core.
-Provisioned: 7 source(s), 375 passages; the room is sealed.
-Quiz drawn from the provisioned material: 203 facts, fixed before the first round.
-  Round 1 — studied 94/375 passages — quiz 82/203
-  Round 2 — studied 188/375 passages — quiz 125/203
-  Round 3 — studied 281/375 passages — quiz 151/203
-  Round 4 — studied 375/375 passages — quiz 203/203
+Provisioned: 7 source(s), 415 passages; the room is sealed.
+Quiz drawn from the provisioned material: 239 facts, fixed before the first round.
+  Round 1 — studied 104/415 passages — quiz 90/239
+  Round 2 — studied 208/415 passages — quiz 126/239
+  Round 3 — studied 311/415 passages — quiz 177/239
+  Round 4 — studied 415/415 passages — quiz 239/239
 The curve is the record: the bench measures the climb, not just the finish (the Captain's learning-curve principle).
 
 THE GAMES LIBRARY — the design takes a seat against the bench computer
@@ -351,38 +351,34 @@ Math Games — DOCTOR RICK 1 vs The Bench Computer
   Strikes: {'DOCTOR RICK 1': 0, 'The Bench Computer': 0}
 
 Scrabble (rack play — no board grid in this build) — DOCTOR RICK 1 vs The Bench Computer
-  Result: DOCTOR RICK 1 wins 143–130
-  DOCTOR RICK 1: 143 points
-  The Bench Computer: 130 points
+  Result: DOCTOR RICK 1 wins 144–141
+  DOCTOR RICK 1: 144 points
+  The Bench Computer: 141 points
   Strikes: {'DOCTOR RICK 1': 0, 'The Bench Computer': 0}
     DOCTOR RICK 1 plays EBONITE for 58 — BINGO, +50. (DOCTOR RICK 1 58 — The Bench Computer 0)
     The Bench Computer plays RURAL for 5. (DOCTOR RICK 1 58 — The Bench Computer 5)
     DOCTOR RICK 1 plays MAIZE for 16. (DOCTOR RICK 1 74 — The Bench Computer 5)
     The Bench Computer plays QUOITS for 15. (DOCTOR RICK 1 74 — The Bench Computer 20)
-    DOCTOR RICK 1 plays WEIR for 7. (DOCTOR RICK 1 81 — The Bench Computer 20)
+    DOCTOR RICK 1 plays EWER for 7. (DOCTOR RICK 1 81 — The Bench Computer 20)
     The Bench Computer plays DROIT for 6. (DOCTOR RICK 1 81 — The Bench Computer 26)
     DOCTOR RICK 1 plays ELUTE for 5. (DOCTOR RICK 1 86 — The Bench Computer 26)
     The Bench Computer plays ATINGLE for 57 — BINGO, +50. (DOCTOR RICK 1 86 — The Bench Computer 83)
-    DOCTOR RICK 1 plays OFF for 9. (DOCTOR RICK 1 95 — The Bench Computer 83)
-    The Bench Computer plays VARAS for 8. (DOCTOR RICK 1 95 — The Bench Computer 91)
-    DOCTOR RICK 1 plays PENG for 7. (DOCTOR RICK 1 102 — The Bench Computer 91)
-    The Bench Computer plays GABY for 10. (DOCTOR RICK 1 102 — The Bench Computer 101)
-    DOCTOR RICK 1 plays INCISE for 8. (DOCTOR RICK 1 110 — The Bench Computer 101)
-    The Bench Computer plays VEX for 13. (DOCTOR RICK 1 110 — The Bench Computer 114)
-    DOCTOR RICK 1 plays JAPED for 15. (DOCTOR RICK 1 125 — The Bench Computer 114)
-    The Bench Computer plays AIS for 3. (DOCTOR RICK 1 125 — The Bench Computer 117)
-    DOCTOR RICK 1 plays HONKY for 15. (DOCTOR RICK 1 140 — The Bench Computer 117)
-    The Bench Computer plays HOO for 6. (DOCTOR RICK 1 140 — The Bench Computer 123)
-    DOCTOR RICK 1 plays MALTED for 9. (DOCTOR RICK 1 149 — The Bench Computer 123)
-    The Bench Computer plays URANIC for 8. (DOCTOR RICK 1 149 — The Bench Computer 131)
+    DOCTOR RICK 1 plays NIFF for 10. (DOCTOR RICK 1 96 — The Bench Computer 83)
+    The Bench Computer plays VARAS for 8. (DOCTOR RICK 1 96 — The Bench Computer 91)
+    DOCTOR RICK 1 plays SPONGY for 12. (DOCTOR RICK 1 108 — The Bench Computer 91)
+    The Bench Computer plays BIOGAS for 9. (DOCTOR RICK 1 108 — The Bench Computer 100)
+    DOCTOR RICK 1 plays EXEC for 13. (DOCTOR RICK 1 121 — The Bench Computer 100)
+    The Bench Computer plays HAVE for 10. (DOCTOR RICK 1 121 — The Bench Computer 110)
+    DOCTOR RICK 1 plays JA for 9. (DOCTOR RICK 1 130 — The Bench Computer 110)
+    The Bench Computer plays KNOT for 8. (DOCTOR RICK 1 130 — The Bench Computer 118)
+    DOCTOR RICK 1 plays PUNY for 9. (DOCTOR RICK 1 139 — The Bench Computer 118)
+    The Bench Computer plays WHOM for 12. (DOCTOR RICK 1 139 — The Bench Computer 130)
+    DOCTOR RICK 1 plays AERIAL for 6. (DOCTOR RICK 1 145 — The Bench Computer 130)
+    The Bench Computer plays COD for 6. (DOCTOR RICK 1 145 — The Bench Computer 136)
     DOCTOR RICK 1 passes.
-    The Bench Computer passes.
+    The Bench Computer plays DID for 5. (DOCTOR RICK 1 145 — The Bench Computer 141)
     DOCTOR RICK 1 passes.
-    The Bench Computer passes.
-    DOCTOR RICK 1 passes.
-    The Bench Computer passes.
-    DOCTOR RICK 1 gives back 6 for unplayed tiles DW.
-    The Bench Computer gives back 1 for unplayed tiles O.
+    DOCTOR RICK 1 gives back 1 for unplayed tiles I.
 
 --------------------------------------------------------------------
 Governed, scored, and signed by Ricky — Artificial Intelligence Benchmark Tester.
