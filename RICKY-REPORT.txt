@@ -44,15 +44,15 @@ DESIGN UNDER TEST: DOCTOR RICK 1
 --------------------------------------------------------------------
 
 STATION 1 — INTAKE
-Files: 32   Total bytes: 164199
+Files: 50   Total bytes: 340504
   72b019a91fda92de…        1641  BENCH.json
   aa3df68121dba056…         133  INSTALL.bat
   fd5455b4e06ce42b…        1678  LABEL.txt
   f9ed4a284d8f6ac0…        3185  LICENSE.txt
   6d689cd6276c3863…        3245  README-FULL.txt
   bb8ff5a43583f8c3…        3245  README.md
-  cc43128bdc2d3109…         695  RICKY-BENCH-RUN.txt
-  19e4a7ee55c44ba1…       30650  RICKY-REPORT.txt
+  41ce02809481bfc6…         701  RICKY-BENCH-RUN.txt
+  98e7ec29a757e58f…       30566  RICKY-REPORT.txt
   80aff04d73b1d45b…         140  RUN-DOCTOR-RICK.bat
   f9c30a4e63de13fa…        5497  STORE-LISTING.txt
   87ba407c2c59aed7…       11482  captains_updater.py
@@ -77,15 +77,33 @@ Files: 32   Total bytes: 164199
   63885bbc51d26eb4…        2365  updates.py
   8f7b2f001ede19d2…        2681  .github/workflows/ricky-evaluation.yml
   4c0f313d148900e3…        2660  .github/workflows/total-defrag-test.yml
+  f53721bee8e12611…       16678  __pycache__/captains_updater.cpython-312.pyc
+  89d2390f3508721b…        7272  __pycache__/cpu_peak_meter.cpython-312.pyc
+  dde4517bba86c793…        9737  __pycache__/diagnose.cpython-312.pyc
+  f61ae15135bf72e9…        2986  __pycache__/doctor_rick.cpython-312.pyc
+  f3cc1b0b788aebc1…       10429  __pycache__/end_task.cpython-312.pyc
+  78045bff00b5267a…        8932  __pycache__/install.cpython-312.pyc
+  7fd3c158be97eb73…       13520  __pycache__/just_examination.cpython-312.pyc
+  a57cd7be510edeb3…        7511  __pycache__/meter.cpython-312.pyc
+  6516f6855c37053c…       11484  __pycache__/player.cpython-312.pyc
+  098fb8f72026085f…        8544  __pycache__/second_in_command.cpython-312.pyc
+  83252fc15421534b…        2358  __pycache__/selftest.cpython-312.pyc
+  4de4f5617ef2f497…        6563  __pycache__/spin_man.cpython-312.pyc
+  42d22816e25c8796…       27543  __pycache__/test_doctor_rick_suite.cpython-312.pyc
+  a832c2f2ed95af6d…        9944  __pycache__/test_total_defrag.cpython-312.pyc
+  e8166f95c5a2cc22…       17342  __pycache__/total_defrag.cpython-312.pyc
+  f28922f8a4933fb5…        3348  __pycache__/transfer.cpython-312.pyc
+  dbbcfa16e8e264fd…        8492  __pycache__/unitmap.cpython-312.pyc
+  a257dbee3b107cba…        3700  __pycache__/updates.cpython-312.pyc
 
 STATION 2 — INTEGRITY
 No bundle manifest presented. The bench built a bundle of the design on the Bond-and-Nasty road and verified it:
-Bundle: 32 files, 164199 bytes — verification: ALL CLEAN
+Bundle: 50 files, 340504 bytes — verification: ALL CLEAN
 
 STATION 3 — STRUCTURE
 Python files: 18   Compile: 18 clean, 0 failed
 Self-test (declared in the manifest): python3 selftest.py
-Exit code: 0   PASS lines: 72   FAIL lines: 0   Ran in 3.42s
+Exit code: 0   PASS lines: 72   FAIL lines: 0   Ran in 2.71s
   | PASS the installer uninstalls with a clean receipt
   | PASS a second uninstall refuses plainly
   | VERDICT: ALL PROVEN.
@@ -115,8 +133,8 @@ Claim: the suite presents twenty files or more
   -> PROVEN
 
 STATION 5 — METERS
-Intake (walk + SHA-256 of every file): 0.00s for 0.16 MB — 121.4 MB/s — load band green (house bars: green >= 40 MB/s, yellow >= 15)
-Whole bench run: 3.52s
+Intake (walk + SHA-256 of every file): 0.00s for 0.32 MB — 253.6 MB/s — load band green (house bars: green >= 40 MB/s, yellow >= 15)
+Whole bench run: 2.80s
 Bands are the house load bands, green/yellow/red, with the raw numbers printed — the MLPerf shape: timed, bounded, reported under stated conditions.
 
 STATION 6 — NO-BRAIN WALK
@@ -126,7 +144,7 @@ Inner material found: NONE — no file carries a brain/key/sealed/kernel/bank ma
 STATION 7 — DRIVERS (the Computer Update System)
 THE COMPUTER UPDATE SYSTEM — the one-button sweep
 Bench Press 2027 · governed by Ricky, Artificial Intelligence Benchmark Tester
-Sweep time: 2026-12-28 06:56 UTC
+Sweep time: 2027-01-01 06:14 UTC
 Driver links: the fleet driver link library has NOT landed yet — this sweep benches against the programs' own manifests, and says so.
 
 APPLICATION: DOCTOR RICK 1
@@ -157,7 +175,7 @@ APPLICATION: DOCTOR RICK 1
     [NOT CHECKED] smartmontools
       license: GPL-2.0 (open source, named)
       answers when called: ANSWERED — the source center answered the bench's call
-      the source currently offers 7 (read live from the maker's releases (GitHub API): tag RELEASE_7_5), but the version aboard is not recorded in the manifest — the bench never calls a driver current on a guess
+      the source currently offers 8.0 (read live from the maker's releases (GitHub API): tag v8.0), but the version aboard is not recorded in the manifest — the bench never calls a driver current on a guess
 
 THE LEDGER — 0 CURRENT · 0 UPDATED · 6 NOT CHECKED · 0 ABSENT · 0 DEFERRED
 Stamps are the bench's honesty stamps: a driver is CURRENT only when both versions were read; anything unread is NOT CHECKED, with its reason printed — never "up to date" on a guess.
